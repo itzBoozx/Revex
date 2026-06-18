@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revex Fan Site</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0f0f0f;
+      color: white;
+      text-align: center;
+    }
+
+    /* 🔥 Cyberpunk Banner */
+    .banner {
+      height: 320px;
+      background-image: url("https://images.unsplash.com/photo-1605902711622-cfb43c4437d6");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      text-shadow: 0 0 10px black;
+    }
+
+    .banner::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(10, 10, 10, 0.6);
+    }
+
+    .banner h1 {
+      font-size: 60px;
+      margin: 0;
+      color: #00e5ff;
+      z-index: 1;
+      text-shadow: 0 0 15px #00e5ff;
+    }
+
+    .banner p {
+      font-size: 18px;
+      color: #ccc;
+      z-index: 1;
+    }
+
+    .section {
+      padding: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 20px;
+      background: #00e5ff;
+      color: black;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      box-shadow: 0 0 10px #00e5ff;
+    }
+
+    .button:hover {
+      background: #00bcd4;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Banner -->
+  <div class="banner">
+    <h1>Revex</h1>
+    <p>Roblox Content Creator Fan Website</p>
+  </div>
+
+  <!-- About -->
+  <div class="section">
+    <h2>About Revex</h2>
+    <p>Fan website for Revex, a Roblox YouTuber who creates fun gaming content.</p>
+  </div>
+
+  <!-- Links -->
+  <div class="section">
+    <h2>Social Links</h2>
+
+    <a class="button" href="https://www.youtube.com/@RevexRBLXX" target="_blank">
+      YouTube Channel
+    </a>
+
+    <a class="button" href="https://discord.gg/CtJQdQ589" target="_blank">
+      Discord Server
+    </a>
+
+    <a class="button" href="https://www.roblox.com/users/3747469962/profile?friendshipSourceType=PlayerSearch" target="_blank">
+      Roblox Profile
+    </a>
+  </div>
+
+</body>
+</html>
